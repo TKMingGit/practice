@@ -7,7 +7,7 @@ package com.tkming.practice.jdkproxy;
  */
 public class SmsServiceImpl implements SmsService {
     @Override
-    public void send(String message) {
-        System.out.println("发送短信: " + message);
+    public void send(String msg) {
+        System.out.println("发送短信: " + msg);
     }
 }

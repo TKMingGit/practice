@@ -8,7 +8,7 @@ package com.tkming.practice.jdkproxy;
 public interface SmsService {
     /**
      * 发送短信
-     * @param message 短信内容
+     * @param msg 短信内容
      */
-    void send(String message);
+    void send(String msg);
 }
